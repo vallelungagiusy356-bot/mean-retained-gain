@@ -1,0 +1,185 @@
+{
+  "property_one": {
+    "non_increasing": {
+      "curves": 20000,
+      "violations": 0,
+      "largest_phi_over_bound": 0.9999962523014941
+    },
+    "steps": {
+      "curves": 20000,
+      "violations": 0,
+      "largest_phi_over_bound": 1.0000000000000002
+    },
+    "allowed_to_rise": {
+      "curves": 20000,
+      "violations": 0,
+      "largest_phi_over_bound": 0.9910376170012659
+    }
+  },
+  "property_two": {
+    "non_increasing": {
+      "sets": 6000,
+      "lower_bound_violations": 0,
+      "upper_bound_violations": 0
+    },
+    "allowed_to_rise": {
+      "sets": 6000,
+      "lower_bound_violations": 214,
+      "upper_bound_violations": 0
+    }
+  },
+  "compact": {
+    "cases": 81,
+    "largest_absolute_difference": 1.734723475976807e-18
+  },
+  "device_gap_shifts": [
+    {
+      "device": "CIGS",
+      "gap_shift_to_gmax_meV": 54.09278819338148
+    },
+    {
+      "device": "CdTe",
+      "gap_shift_to_gmax_meV": 11.688203616635251
+    },
+    {
+      "device": "GaAs",
+      "gap_shift_to_gmax_meV": 25.037277776188915
+    },
+    {
+      "device": "Perovskite, 1.57 eV",
+      "gap_shift_to_gmax_meV": 36.01293307254139
+    },
+    {
+      "device": "Perovskite, 1.67 eV",
+      "gap_shift_to_gmax_meV": 59.207788467471765
+    },
+    {
+      "device": "c-Si",
+      "gap_shift_to_gmax_meV": 33.31077178460884
+    }
+  ],
+  "alternative_silicon": {
+    "F_SC": 0.9550691244239632,
+    "G_SC_percent": 4.704463208685161,
+    "margin_above_gmax_points": 0.3203295969941379
+  },
+  "unassigned_threshold_gaps": {
+    "perovskite_v63": 1.5420920203121034,
+    "organic_v63": 1.6039352966771576
+  },
+  "shapes": {
+    "largest_difference_T_over_lambda_ge_5": 0.006737946999085476,
+    "difference_by_shape": {
+      "step": 0.0,
+      "linear": 0.0,
+      "exponential": 0.006737946999085476,
+      "weibull2": 3.690858729754609e-10
+    },
+    "dense_weekly_exponential_below_step": 0.27253179303401254
+  },
+  "patches": {
+    "linear": {
+      "empirical_phi": 0.392261436205854,
+      "closed_form_phi_at_empirical_lambda": 0.392261436205854,
+      "relative_difference": 0.0
+    },
+    "exponential": {
+      "empirical_phi": 0.3660524419543356,
+      "closed_form_phi_at_empirical_lambda": 0.3707792267142097,
+      "relative_difference": 0.012748245908386413
+    },
+    "weibull2": {
+      "empirical_phi": 0.4035861349391936,
+      "closed_form_phi_at_empirical_lambda": 0.4032553388488427,
+      "relative_difference": 0.0008203142239733285
+    },
+    "largest_relative_difference": 0.012748245908386413
+  },
+  "weighting": [
+    {
+      "case": "porous_monthly",
+      "life_years": 3.0,
+      "start_day": 0,
+      "seed": 20250304,
+      "Yd_exact_points": 0.3810263856151137,
+      "Yd_compact_points": 0.36,
+      "relative_difference_percent": 5.840662670864938
+    },
+    {
+      "case": "porous_weekly",
+      "life_years": 0.6923076923076923,
+      "start_day": 0,
+      "seed": 20250305,
+      "Yd_exact_points": 0.10272828526300792,
+      "Yd_compact_points": 0.08307692307692308,
+      "relative_difference_percent": 23.654417446213237
+    },
+    {
+      "case": "dense_weekly",
+      "life_years": 19.23076923076923,
+      "start_day": 0,
+      "seed": 20250306,
+      "Yd_exact_points": 2.331083706327352,
+      "Yd_compact_points": 2.3076923076923075,
+      "relative_difference_percent": 1.0136272741852803
+    },
+    {
+      "case": "install_january",
+      "life_years": 0.6923076923076923,
+      "start_day": 0,
+      "seed": 20250307,
+      "Yd_exact_points": 0.09949607355385903,
+      "Yd_compact_points": 0.08307692307692308,
+      "relative_difference_percent": 19.76379224075624
+    },
+    {
+      "case": "install_april",
+      "life_years": 0.6923076923076923,
+      "start_day": 90,
+      "seed": 20250308,
+      "Yd_exact_points": 0.10958270703784456,
+      "Yd_compact_points": 0.08307692307692308,
+      "relative_difference_percent": 31.90511032333143
+    },
+    {
+      "case": "install_july",
+      "life_years": 0.6923076923076923,
+      "start_day": 181,
+      "seed": 20250309,
+      "Yd_exact_points": 0.07617673064073212,
+      "Yd_compact_points": 0.08307692307692308,
+      "relative_difference_percent": -8.305787191711334
+    },
+    {
+      "case": "install_october",
+      "life_years": 0.6923076923076923,
+      "start_day": 273,
+      "seed": 20250310,
+      "Yd_exact_points": 0.07323514806264225,
+      "Yd_compact_points": 0.08307692307692308,
+      "relative_difference_percent": -11.846581035708393
+    }
+  ],
+  "degradation_only": {
+    "linear_percent_above_compact": 10.666666666666668,
+    "exponential_percent_above_compact": 9.892953413758487
+  },
+  "dynamic_soiling_selected": {
+    "decaying": 0.21060295890410954,
+    "constant": -0.8655315068493152
+  },
+  "failure_criterion": {
+    "linear": {
+      "lambda_over_failure_time": 0.5555555555555555,
+      "phi_monthly": 0.06666666666666667
+    },
+    "exponential": {
+      "lambda_over_failure_time": 0.43429448190325187,
+      "phi_monthly": 0.052115337586492255
+    },
+    "weibull2": {
+      "lambda_over_failure_time": 0.584032609072867,
+      "phi_monthly": 0.07008391308874405
+    }
+  }
+}

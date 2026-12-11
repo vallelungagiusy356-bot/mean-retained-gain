@@ -1,0 +1,4 @@
+model,N_f,endpoint_years,endpoint_interpretation,phi_dur,Yd_percentage_points
+step,36,3.0,abrupt failure,0.12,0.36
+exponential,36,3.0,10% retention,0.052115337586492255,0.15634601275947677
+weibull_m2,36,3.0,10% retention,0.07008391308874402,0.21025173926623208

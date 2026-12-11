@@ -1,0 +1,16 @@
+{
+  "checks_total": 29,
+  "pass_criteria": 23,
+  "passed": 23,
+  "failed": 0,
+  "numeric_reports": 6,
+  "dynamic_selected_points": {
+    "decaying": 0.21060295890410954,
+    "constant": -0.8655315068493152
+  },
+  "propagation_rows": 4,
+  "propagation_draws_per_row": 40000,
+  "physical_validation": "limited_field_check",
+  "field_check": "Nishioka et al. (2019): published 3.9% mean gain and 3.5-year persistence; approximate figure trend only.",
+  "scope": "Implementation checks plus a bounded external field consistency check. No measured serial r(t), no calibration of A6, no abrasion-to-field validation, and no universal decay-law validation."
+}

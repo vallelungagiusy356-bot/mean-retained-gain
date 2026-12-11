@@ -1,0 +1,30 @@
+id,kind,name,passed,value,expected,status
+P1_MONO,pass,Property 1: non-increasing curves,True,0,0,PASS
+P1_STEP,pass,Property 1: step curves,True,0,0,PASS
+P1_RISE,pass,Property 1: curves allowed to rise,True,0,0,PASS
+P1_RATIO,pass,Property 1: step attains bound,True,1.0000000000000002,1.0,PASS
+P2_MONO_LOWER,pass,Property 2: monotonic lower bound,True,0,0,PASS
+P2_MONO_UPPER,pass,Property 2: monotonic upper bound,True,0,0,PASS
+P2_RISE_UPPER,pass,Property 2: rising-curve upper bound,True,0,0,PASS
+TABLE1,pass,Table S8: 78 numeric fields regenerated,True,78,78,PASS
+TABLE2,pass,Table S9: four scenario intervals regenerated,True,4,4,PASS
+COMPACT,pass,"Compact form versus definition (D), 81 cases",True,1.734723475976807e-18,<1e-12,PASS
+SOILING,pass,"Soiling bounds, 90 cases",True,0,0,PASS
+MECHANISMS,pass,"Three mechanisms, 36 combinations",True,0,0,PASS
+GMAX0,pass,Optical ceiling with Rc=0,True,0.04384133611691023,0.0438,PASS
+GMAX10,pass,Optical ceiling with Rc=0.10,True,0.03945720250521921,0.0395,PASS
+RATIO,pass,Dense/porous weekly step ratio,True,5.0,5.0,PASS
+P3,pass,P3(i): two-year weekly bounds,True,"[0.6923076923076923, 1.7307692307692308]","[0.69, 1.73]",PASS
+KARIN_L80,pass,Karin internal consistency: L80,True,11.199999999999998,11.2,PASS
+KARIN_PHI8,pass,Karin internal consistency: φ(8y),True,0.9285714285714286,0.929,PASS
+KARIN_PHI25,pass,Karin internal consistency: φ(25y),True,0.7767857142857143,0.777,PASS
+EXACT,pass,Exact multiplicative near-cancellation example,True,-0.26239999999999597,-0.2624,PASS
+VOC,pass,"Ideal Voc increment at 3%, 300 K",True,0.7641541492356961,0.76,PASS
+DEVICE,pass,Table S2 regimes and margins,True,"['C', 'C', 'C', 'C', 'C', 'C']","['C', 'C', 'C', 'C', 'C', 'C']",PASS
+S5,pass,Table S5: continuous model within one daily endpoint,True,"[0.0, 0.8198792981401937, -1.0]",absolute difference <= 1,PASS
+SHAPES_CLOSE,number,Maximum shape difference for T/Λ≥5,,0.006737946999085476,,NUMBER
+SHAPES_DEFICIT,number,Dense weekly exponential deficit below step,,0.27253179303401254,,NUMBER
+PATCHES,number,Largest patch/closed-form relative difference,,0.012748245908386413,,NUMBER
+P2_RISE_LOWER,number,Rising-curve lower-bound failures,,214,,NUMBER
+WEIGHTING,number,"Seasonal, cloud and degradation weighting",,"{'linear_percent_above_compact': 10.666666666666668, 'exponential_percent_above_compact': np.float64(9.892953413758487)}",,NUMBER
+DYNAMIC,number,Non-calibrated dynamic soiling outcomes,,"{'decaying': 0.21060295890410954, 'constant': -0.8655315068493152}",,NUMBER

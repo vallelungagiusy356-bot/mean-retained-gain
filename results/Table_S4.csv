@@ -1,0 +1,10 @@
+Check,What was tested,Result
+Property 1,"20,000 random curves in each of three families",violations=0+0+0; largest ratio=1.000
+Property 2,"6,000 random sets of two or three curves",monotonic lower/upper=0/0; rising lower=214
+Tables S8 and S9,Formula recomputation,Table S8 numeric fields=78/78; Table S9 intervals=4/4
+Shapes of r(t),Four shapes with common Λ,T/Λ>=5 maximum=0.67%; exponential deficit=27.3%
+Compact form and definition (D),81 A1–A5 cases,largest difference=1.73e-18
+Patches and closed forms,"4,000 patches per gradual shape",largest relative difference=1.3%
+Soiling bounds,90 endpoint cases,failures=0
+Three mechanisms,36 combinations,failures=0
+Numbers in the main text,"Ceiling, ratios, P3(i), Karin and voltage",gmax=4.3841%; ratio=5.00; Voc=0.764 mV

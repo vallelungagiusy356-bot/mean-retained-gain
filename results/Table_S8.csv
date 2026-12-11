@@ -1,0 +1,8 @@
+Scenario,L (years),Step,Linear,Exponential,Weibull m = 2,Field / stress
+"Porous silica, monthly cleaning",4.17–16.67,0.17–0.67,0.17–0.62,0.17–0.52,0.17–0.63,0.12 (0.08–0.20; L = 3)
+"Porous silica, weekly cleaning",0.96–3.85,0.04–0.15,0.04–0.15,0.04–0.15,0.04–0.15,0.028 (0.018–0.046; L = 0.69)
+"Porous silica, daily cleaning",0.14–0.56,0.006–0.022,0.006–0.022,0.006–0.022,0.006–0.022,0.0040 (0.0027–0.0067; L = 0.1)
+"Dense multilayer, monthly cleaning",83.33–416.67,1.00,0.93–0.98,0.86–0.97,0.98–1.00,0.20–1.00
+"Dense multilayer, weekly cleaning",19.23–96.15,0.77–1.00,0.68–0.94,0.56–0.88,0.69–0.98,0.05–0.23
+"Dense multilayer, daily cleaning",2.78–13.89,0.11–0.56,0.11–0.55,0.11–0.46,0.11–0.54,0.007–0.033
+"Porous silica, chemical thinning only (L80 = 7.5–25 years; Λ = 18.8–62.5 years)",–,–,0.67–0.90,–,–,–

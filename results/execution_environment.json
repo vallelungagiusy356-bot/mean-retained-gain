@@ -1,0 +1,24 @@
+{
+  "package_version": "1.0.0",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.2.5",
+  "scipy": "1.16.2",
+  "pandas": "2.3.2",
+  "matplotlib": "3.10.3",
+  "spectrum_sha256": "1a363acf5d444fd42649df283a465c0dcb7cafa56e6a581ba8cecec5792f2631",
+  "seeds": {
+    "property_one": 20250301,
+    "property_two": 20250331,
+    "patches": 20250342,
+    "monthly": 20250304,
+    "weekly": 20250305,
+    "dense_weekly": 20250306,
+    "january": 20250307,
+    "april": 20250308,
+    "july": 20250309,
+    "october": 20250310,
+    "propagation": 20250311
+  },
+  "draws_per_propagation_row": 40000
+}

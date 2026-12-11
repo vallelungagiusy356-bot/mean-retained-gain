@@ -1,0 +1,5 @@
+Scenario,Yd_lower_points,Yd_upper_points,Yd (percentage points)
+"Porous silica, monthly cleaning",0.24,2.0,0.2–2
+"Porous silica, weekly cleaning",0.05538461538461539,0.46153846153846156,0.06–0.5
+"Dense multilayer, weekly cleaning",0.1381851681252879,3.0,0.1–3
+"Dense multilayer, daily cleaning",0.01996007984031936,1.6666666666666667,0.02–2

@@ -1,0 +1,5 @@
+scenario,seed,draws,q05_Yd_points,median_Yd_points,q95_Yd_points,interpretation
+"Porous silica, monthly cleaning",20250311,40000,0.2662221367686501,0.6573720969439765,2.013127129799284,assumption-conditional scenario range
+"Porous silica, weekly cleaning",20250312,40000,0.06068356607583722,0.15151405952792202,0.49052195895358286,assumption-conditional scenario range
+"Dense multilayer, weekly cleaning",20250313,40000,0.19717841538946226,1.5685269802660822,3.8237202107946926,assumption-conditional scenario range
+"Dense multilayer, daily cleaning",20250314,40000,0.02796934028089279,0.13688319339297467,1.6902917276758689,assumption-conditional scenario range

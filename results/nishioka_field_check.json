@@ -1,0 +1,35 @@
+{
+  "source": "Nishioka, Moe and Ota, Coatings 2019, 9, 49, Fig. 2c; DOI 10.3390/coatings9010049",
+  "published_mean_ratio": 1.039,
+  "published_mean_gain_percent": 3.9,
+  "published_observation_end": "2018-06-30",
+  "coating_date": "2014-12-25",
+  "image_derived_post_mean_ratio": 1.0290836740441485,
+  "image_derived_post_median_ratio": 1.0288537549407115,
+  "image_derived_trend_per_year": 0.0019902585394225222,
+  "image_derived_intercept": 1.025595091318546,
+  "post_coating_pixel_columns": 814,
+  "scope": "Approximate graphical trend check only; not original daily data, not a correction of the published 3.9% mean, not a fitted decay law, and not validation of A6 or abrasive-cleaning durability.",
+  "calibration": {
+    "source_doi": "10.3390/coatings9010049",
+    "source_figure": "2c",
+    "source_licence": "CC BY 4.0",
+    "start_date": "2014-04-04",
+    "end_date": "2018-06-30",
+    "coating_date": "2014-12-25",
+    "post_coating_min_x": 325,
+    "axes": {
+      "x_start": 150,
+      "x_end": 1150,
+      "y_at_ratio_1_1": 63,
+      "y_at_ratio_0_9": 569,
+      "ratio_high": 1.1,
+      "ratio_low": 0.9
+    },
+    "red_threshold": {
+      "min_red": 130,
+      "red_minus_green": 25,
+      "red_minus_blue": 15
+    }
+  }
+}
