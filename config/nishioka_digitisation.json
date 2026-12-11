@@ -1,0 +1,22 @@
+{
+  "source_doi": "10.3390/coatings9010049",
+  "source_figure": "2c",
+  "source_licence": "CC BY 4.0",
+  "start_date": "2014-04-04",
+  "end_date": "2018-06-30",
+  "coating_date": "2014-12-25",
+  "post_coating_min_x": 325,
+  "axes": {
+    "x_start": 150,
+    "x_end": 1150,
+    "y_at_ratio_1_1": 63,
+    "y_at_ratio_0_9": 569,
+    "ratio_high": 1.1,
+    "ratio_low": 0.9
+  },
+  "red_threshold": {
+    "min_red": 130,
+    "red_minus_green": 25,
+    "red_minus_blue": 15
+  }
+}

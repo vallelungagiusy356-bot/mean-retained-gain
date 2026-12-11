@@ -1,0 +1,31 @@
+{
+  "horizon_years": 25.0,
+  "short_horizon_years": 2.0,
+  "g_opt": 0.03,
+  "g_opt_range": [0.02, 0.04384133611691023],
+  "R0": 0.042,
+  "Rc_base": 0.0,
+  "porous_nf_laboratory": [50, 200],
+  "dense_nf_laboratory": [1000, 5000],
+  "field_nf": [24, 60],
+  "field_nf_base": 36,
+  "field_remaining_area": 0.10,
+  "cleanings_per_year": {"monthly": 12, "weekly": 52, "daily": 360},
+  "dense_stress_factor": 16.7,
+  "chemical_L80_years": [7.5, 25.0],
+  "temperature_K": 300.0,
+  "random_curve_grid_points": 201,
+  "property_one_curves_per_family": 20000,
+  "property_two_sets": 6000,
+  "property_two_rise_probability": 0.015,
+  "patches_per_gradual_shape": 4000,
+  "propagation_draws_per_row": 40000,
+  "dynamic_soiling": {
+    "uncoated_dirt_rate_per_day": 0.0016,
+    "kappa": [-0.5, 0.5],
+    "effective_month_days": 30.515,
+    "weekly_interval_days": 7.0,
+    "calibrated": false
+  },
+  "status": "All numerical intervals are assumption-conditional scenario ranges, not experimental uncertainties or confidence intervals."
+}
