@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Mean Retained Gain: reproduction package"
+message: "If you use this software, please cite the associated Viewpoint and this repository."
+type: software
+authors:
+  - given-names: Giusi
+    family-names: Vallelunga
+    orcid: https://orcid.org/0009-0005-3045-5908
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+repository-code: https://github.com/YOUR-GITHUB-USERNAME/mean-retained-gain
+keywords:
+  - photovoltaics
+  - anti-reflective coatings
+  - durability
+  - soiling
+  - reproducibility
