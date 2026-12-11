@@ -6,19 +6,9 @@ Executable calculations supporting **“From Optical Gain to Retained Energy Ben
 
 ## Open in Google Colab
 
-The Colab entry point is [`notebook/Mean_Retained_Gain_Colab.ipynb`](notebook/Mean_Retained_Gain_Colab.ipynb).
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vallelungagiusy356-bot/mean-retained-gain/blob/main/notebook/Mean_Retained_Gain_Colab.ipynb)
 
-After creating the public GitHub repository:
-
-1. replace `YOUR-GITHUB-USERNAME` in the notebook, `CITATION.cff` and this README with the actual GitHub user or organisation;
-2. commit and push the change;
-3. use this badge/link:
-
-```markdown
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/mean-retained-gain/blob/main/notebook/Mean_Retained_Gain_Colab.ipynb)
-```
-
-Before publication, the notebook can also be uploaded manually to Colab together with a local copy of the repository.
+The Colab entry point is [`notebook/Mean_Retained_Gain_Colab.ipynb`](notebook/Mean_Retained_Gain_Colab.ipynb). The notebook clones this repository, installs the pinned requirements and regenerates every result described below.
 
 ## Local reproduction
 
